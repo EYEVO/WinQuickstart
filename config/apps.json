@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "name": "Browsers",
+      "apps": [
+        { "name": "Google Chrome", "id": "Google.Chrome", "common": true },
+        { "name": "Mozilla Firefox", "id": "Mozilla.Firefox", "common": true },
+        { "name": "Brave", "id": "Brave.Brave", "common": false }
+      ]
+    },
+    {
+      "name": "Communication",
+      "apps": [
+        { "name": "Discord", "id": "Discord.Discord", "common": true },
+        { "name": "Telegram Desktop", "id": "Telegram.TelegramDesktop", "common": false },
+        { "name": "WhatsApp", "id": "WhatsApp.WhatsApp", "common": true }
+      ]
+    },
+    {
+      "name": "Media",
+      "apps": [
+        { "name": "Spotify", "id": "Spotify.Spotify", "common": true },
+        { "name": "OBS Studio", "id": "OBSProject.OBSStudio", "common": false },
+        { "name": "VLC Media Player", "id": "VideoLAN.VLC", "common": true }
+      ]
+    },
+    {
+      "name": "Utilities",
+      "apps": [
+        { "name": "7-Zip", "id": "7zip.7zip", "common": true },
+        { "name": "Notepad++", "id": "Notepad++.Notepad++", "common": true },
+        { "name": "PowerToys", "id": "Microsoft.PowerToys", "common": true },
+        { "name": "Git", "id": "Git.Git", "common": true },
+        { "name": "Visual Studio Code", "id": "Microsoft.VisualStudioCode", "common": true },
+        { "name": "Foxit PDF Reader", "id": "Foxit.FoxitReader", "common": true },
+        { "name": "Adobe Acrobat Reader (64-bit)", "id": "Adobe.Acrobat.Reader.64-bit", "common": false },
+        { "name": "ShareX", "id": "ShareX.ShareX", "common": true },
+        { "name": "Greenshot", "id": "Greenshot.Greenshot", "common": false }
+      ]
+    },
+    {
+      "name": "Games / Launchers",
+      "apps": [
+        { "name": "Steam", "id": "Valve.Steam", "common": true },
+        { "name": "Epic Games Launcher", "id": "EpicGames.EpicGamesLauncher", "common": true },
+        { "name": "EA App", "id": "ElectronicArts.EADesktop", "common": false },
+        { "name": "Ubisoft Connect", "id": "Ubisoft.Connect", "common": false },
+        { "name": "Battle.net", "id": "Blizzard.BattleNet", "common": false }
+      ]
+    }
+  ]
+}
